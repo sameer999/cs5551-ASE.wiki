@@ -4,6 +4,12 @@ Class Id  : 57 (15-2)
 
 Mail Id : sy9bd@mail.umkc.edu
 
+Technical Partner Name: Vivek. Maliye
+
+Class Id : 33
+
+Mail Id: vmvby@mail.umkc.edu
+
 
 Screenshots of the softwares installed:
 
