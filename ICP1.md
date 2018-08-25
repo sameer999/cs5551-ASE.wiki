@@ -6,6 +6,8 @@ Mail Id : sy9bd@mail.umkc.edu
 
 Technical Partner Name: Vivek. Maliye
 
+partner's wiki page link : [https://github.com/mvivek3105/A.S.E/wiki/ICP1](https://github.com/mvivek3105/A.S.E/wiki/ICP1)
+
 Class Id : 33
 
 Mail Id: vmvby@mail.umkc.edu
