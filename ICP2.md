@@ -6,9 +6,9 @@ Class Id : 33
 
 ### Bootstrap application to display weather details for next 5 hours
 Application contains 2 text fields to input State code, City name and a button to display weather details when it is clicked
-![](https://github.com/sameer999/cs5551-ASE/blob/master/ICP2/weather_details1.png)
+![](https://github.com/sameer999/cs5551-ASE/blob/master/ICP2/documentation/weather_details_1.png)
 
 
-![](https://github.com/sameer999/cs5551-ASE/blob/master/ICP2/weather_details_2.png)
+![](https://github.com/sameer999/cs5551-ASE/blob/master/ICP2/documentation/weather_details_2.png)
 
  
