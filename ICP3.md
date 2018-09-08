@@ -20,9 +20,9 @@
 
 caloriescount function is used to retrieve the details from Nutritionix API.
 
-getsound1 function is used for speech output with the help of Watson text to speech API.
+getsound function is used for speech output with the help of Watson text to speech API.
 
-[Youtube ](https://www.youtube.com/watch?v=u9X8nad3md8&feature=youtu.be)
+[YouTube Video Link ](https://www.youtube.com/watch?v=u9X8nad3md8&feature=youtu.be)
 
 **Screenshots**:
 
