@@ -10,4 +10,7 @@
 
 **Objective:** To develop an Android Application which displays the user's current location with a marker on the map along with latitude and longitude coordinates.
 
+Google Maps API key is created for accessing the google maps from the android device.
+
+
 **References :**
